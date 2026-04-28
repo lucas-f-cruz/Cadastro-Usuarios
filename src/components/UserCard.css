@@ -1,0 +1,88 @@
+/* .user-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 0.8rem;
+    background-color: white;
+}
+
+.user-card-avatar {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-card-info {} */
+
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 0.8rem;
+    background-color: white;
+}
+
+.user-card-avatar {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.user-card-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-card-info p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0.1rem 0;
+    font-size: 0.9rem;
+}
+
+.user-card-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex-shrink: 0;
+}
+
+.user-card-buttons button {
+    padding: 0.5rem 0.8rem;
+    border-radius: 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-deletar {
+    background: linear-gradient(135deg, #ea6666, #a24b4b);
+    color: #fff;
+}
+
+.btn-editar {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+}
+
+.btn-deletar:hover,
+.btn-editar:hover {
+    opacity: 0.8;
+}
+
+.user-card-info input {
+    display: block;
+    width: 100%;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.5rem;
+    border: 1px solid #eee;
+    font-size: 0.85rem;
+    margin: 0.2rem 0;
+}
